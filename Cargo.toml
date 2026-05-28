@@ -1,0 +1,24 @@
+[workspace]
+resolver = "3"
+members = ["crates/zeta-compiler","crates/zeta-core",
+    "crates/zeta-ir",
+    "crates/zeta-kernels",
+    "crates/zeta-macros", "crates/zeta-metal",
+    "examples/test_macro",
+]
+
+
+[workspace.package]
+edition = "2024"
+license = "Apache-2.0"
+readme = "README.md"
+
+
+[workspace.dependencies]
+quote = "1.0.45"
+proc-macro2 = "1.0.106"
+syn = "2.0.117"
+zeta-ir = { path = "crates/zeta-ir" }
+
+
+
